@@ -1,0 +1,24 @@
+# Dependências
+node_modules/
+
+# Apps (baixar manualmente, ver README)
+*.apk
+apps/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Relatórios
+allure-results/
+allure-report/
+reports/
+test-results/
+screenshots/
+
+# Sistema / IDE
+.DS_Store
+.vscode/
+.idea/
+.env
